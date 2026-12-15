@@ -113,7 +113,7 @@ const services: UsesItem[] = [
 	},
 	{
 		name: "Cloudflare",
-		description: "DNS, edge delivery, hosting for this site, and Tunnel for self-hosted services.",
+		description: "DNS, edge delivery, site hosting, and Tunnel for self-hosted services.",
 		href: "https://www.cloudflare.com/",
 	},
 	{

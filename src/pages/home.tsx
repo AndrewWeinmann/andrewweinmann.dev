@@ -7,7 +7,7 @@ const currently = [
 	{ label: "watching", value: "Cavs basketball" },
 	{ label: "reading", value: "Dungeon Crawler Carl series" },
 	{ label: "playing", value: "Slay the Spire II, Factorio, and Satisfactory" },
-	{ label: "learning", value: "agentic coding" },
+	{ label: "learning", value: "agentic coding techniques" },
 ];
 
 export default function Home() {

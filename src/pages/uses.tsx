@@ -1,6 +1,6 @@
 import ExternalLink from "../components/external-link.tsx";
 
-// cspell:ignore Lemokey ultrawide Arctis Bitwarden Jellyfin Portainer
+// cspell:ignore Lemokey ultrawide Arctis Bitwarden Jellyfin Komodo
 
 interface UsesItem {
 	name: string;
@@ -113,7 +113,7 @@ const services: UsesItem[] = [
 	},
 	{
 		name: "Cloudflare",
-		description: "DNS, edge delivery, and hosting for this site.",
+		description: "DNS, edge delivery, hosting for this site, and Tunnel for self-hosted services.",
 		href: "https://www.cloudflare.com/",
 	},
 	{
@@ -127,9 +127,14 @@ const services: UsesItem[] = [
 		href: "https://tailscale.com/",
 	},
 	{
-		name: "Portainer",
+		name: "Komodo",
 		description: "Container management for the home server stack.",
-		href: "https://www.portainer.io/",
+		href: "https://komo.do/",
+	},
+	{
+		name: "Pocket ID",
+		description: "Self-hosted passkey sign-in for my services.",
+		href: "https://pocket-id.org/",
 	},
 	{
 		name: "Jellyfin",

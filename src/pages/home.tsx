@@ -4,10 +4,10 @@ import Avatar from "../components/avatar.tsx";
 const currently = [
 	{ label: "working on", value: "expanding my home server stack" },
 	{ label: "developing", value: "family utilities" },
-	{ label: "watching", value: "Ohio State football and Cavs basketball" },
+	{ label: "watching", value: "Cavs basketball" },
 	{ label: "reading", value: "Dungeon Crawler Carl series" },
-	{ label: "playing", value: "Palworld, Slay the Spire II, Factorio, and Satisfactory" },
-	{ label: "learning", value: "AI coding techniques" },
+	{ label: "playing", value: "Slay the Spire II, Factorio, and Satisfactory" },
+	{ label: "learning", value: "agentic coding techniques" },
 ];
 
 export default function Home() {

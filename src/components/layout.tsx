@@ -44,7 +44,7 @@ export default function Layout() {
 						>
 							<LinkedInIcon />
 						</ExternalLink>
-						<span>Updated November 2026</span>
+						<span>Updated December 2026</span>
 					</div>
 					<span>Made in Wisconsin. Dog approved.</span>
 				</div>
